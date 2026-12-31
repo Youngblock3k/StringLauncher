@@ -1,5 +1,0 @@
-.tools/
-build/
-.gradle/
-run/
-*.log
